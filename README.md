@@ -27,6 +27,8 @@
 ---
 
 > **A live, early-stage product.** The web app is live at [ezbill.live](https://ezbill.live). NFC table-tap is a pilot, and the Android app with the UPI SMS reader is not on the Play Store yet. The screens below are the real app with demo data.
+>
+> **This repo is the rebuild** (November 2026 onward): its own Supabase backend, the new Ink & Paper design and stricter bill reading. The original version, built with Lovable, is kept separately in [ez-bill1](https://github.com/omkarpatilswork/ez-bill1).
 
 ---
 
@@ -212,8 +214,8 @@ Ask questions like "What did I spend on food last month?" and get answers ground
 You'll need Node 22 and a Supabase project.
 
 ```bash
-git clone https://github.com/omkarpatilswork/ez-bill1.git
-cd ez-bill1
+git clone https://github.com/omkarpatilswork/ezz-bill.git
+cd ezz-bill
 npm install
 cp .env.example .env   # add your Supabase URL, project ID and publishable key
 npm run dev            # http://localhost:8080
@@ -229,7 +231,7 @@ Edge Functions live in `supabase/functions/` and the schema in `supabase/migrati
 ## Repository map
 
 ```
-ez-bill1/
+ezz-bill/
 ├── src/
 │   ├── pages/next/         Home, Bills, BillDetail, AddBill, Spending, MoneyLeaks,
 │   │                       MonthlySummary, AskAi, WarrantyVault, Subscriptions, Splits, …
